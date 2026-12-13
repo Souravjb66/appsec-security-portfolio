@@ -175,5 +175,6 @@ Introduction to cyber security (Cisco Networking Academy)
 ## Contact
 
 GitHub: https://github.com/Souravjb66
-
+Email: souravjyoti87@gmail.com 
+Linkdin: linkedin.com/in/sourav-jyoti-borah-2a6734235
 This repository is a living portfolio. Additional assessments, evidence, remediation details, and security research will be added as the work progresses.
